@@ -24,9 +24,13 @@ if __name__ == "__main__":
                         else:
                             print(not_valid)
                     break
-                else:
-                    functions.check_saves()
-                    break
+                elif play_or_save==2:
+                    user_input=input("What save do you want to check into? (slots 1-3) ")
+                    if user_input.isdigit():
+                        functions.check_saves(int(user_input))
+                    else:
+                        print(not_valid)
+                        break
             else:
                 print(not_valid)
         else:
