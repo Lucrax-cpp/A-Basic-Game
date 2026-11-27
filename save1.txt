@@ -1,0 +1,5 @@
+health: 20
+level: 10
+xp left for level-up: 7
+enemies killed: 102
+items: ['sword, bread']
