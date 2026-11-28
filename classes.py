@@ -18,3 +18,4 @@ class Player:
     sword_level=1
     items=[""]  # noqa: RUF012
     enemies_killed=0
+    xp_left_for_levelup=25*level
