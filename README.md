@@ -1,4 +1,4 @@
-##How to install the game
+## How to install the game
 1. Clone the repository:
 ```bash
 git clone https://github.com/Lucrax-cpp/A-Basic-Game BasicGame
