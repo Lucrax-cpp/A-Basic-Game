@@ -11,6 +11,7 @@ if __name__ == "__main__":
             break
         print("1. Play")
         print("2. Saves")
+        print("3. Exit")
         play_or_save=input("Choose an option (a number): ")
         if play_or_save.isdigit():
             play_or_save=int(play_or_save)
@@ -31,6 +32,8 @@ if __name__ == "__main__":
                     else:
                         print(not_valid)
                         break
+                elif play_or_save==3:
+                    sys.exit(1)
             else:
                 print(not_valid)
         else:
