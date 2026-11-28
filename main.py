@@ -15,7 +15,7 @@ if __name__ == "__main__":
         play_or_save=input("Choose an option (a number): ")
         if play_or_save.isdigit():
             play_or_save=int(play_or_save)
-            if 1<=play_or_save<=2:
+            if 1<=play_or_save<=3:
                 if play_or_save==1:
                     while True:
                         user_input=input("On what save do you want to keep the progress? (slots 1-3) ")
